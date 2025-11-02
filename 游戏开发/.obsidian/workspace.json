@@ -1,0 +1,250 @@
+{
+  "main": {
+    "id": "889865895f8a5f58",
+    "type": "split",
+    "children": [
+      {
+        "id": "fad1c2554151ecbc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d83e88f69f8930f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "面向对象/多态.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "多态"
+            }
+          },
+          {
+            "id": "ba5223df04d3e070",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名"
+            }
+          },
+          {
+            "id": "fbd39fc103a27ead",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "面向对象/抽象方法.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "抽象方法"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b0ba5d65d862d3ac",
+    "type": "split",
+    "children": [
+      {
+        "id": "1311f0186c3374a1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "453375f76d4d554d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "44989210aca7484d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "6997aac0d8b48329",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1e3b8cb7a29635f8",
+    "type": "split",
+    "children": [
+      {
+        "id": "9d61f037b568d988",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1904527a399fe736",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2025-09-22.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "2025-09-22 的反向链接列表"
+            }
+          },
+          {
+            "id": "e079ceb1f26bf3e3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2025-09-22.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "2025-09-22 的出链列表"
+            }
+          },
+          {
+            "id": "d9e1033a7d568ced",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "613334a2b7e629ca",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2025-09-22.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "2025-09-22 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false
+    }
+  },
+  "active": "ba5223df04d3e070",
+  "lastOpenFiles": [
+    "面向对象/面向对象综述.pdf",
+    "面向对象/Generated Image October 30, 2025 - 9_11PM.png",
+    "Generated Image October 30, 2025 - 9_11PM.png",
+    "面向对象/多态.md",
+    "未命名.md",
+    "面向对象/抽象类.md",
+    "面向对象/抽象方法.md",
+    "隔膜/模型试玩.md",
+    "隔膜/角色数据处理.png",
+    "错误集锦/列表 UI 显示问题.md",
+    "错误集锦/可访问性不一致,字段类型 x 的可访问性低于字段 y.md",
+    "unity hub/界面概览.md",
+    "错误集锦/未添加组件.md",
+    "未命名.base",
+    "图片/Pasted image 20251028141640.png",
+    "图片/Pasted image 20251028143752.png",
+    "面向对象/面向对象综述.md",
+    "面向对象/修饰符.md",
+    "面向对象.rar",
+    "面向对象/Merged - 抽象方法.md",
+    "面向对象/字段，属性.md",
+    "面向对象/类.md",
+    "unity hub/Sprite Renderer 组件完全解析.md",
+    "unity hub/UI slide(滑块)组件.md",
+    "unity hub/协程.md",
+    "unity hub/协程 1.md",
+    "面向对象/模板化方法.md",
+    "C 沙噗/object.md",
+    "C 沙噗/out 关键字.md",
+    "C 沙噗/变量类型.md",
+    "git 基础/提交.md",
+    "unity hub/Anchor 锚点设置.md",
+    "Pasted image 20251028141610.png",
+    "Pasted image 20251028141613.png",
+    "Pasted image 20251028141615 1.png",
+    "Pasted image 20251028141615.png",
+    "unity hub/面板设置.md",
+    "图片/Unity Hub 典型界面.png",
+    "错误集锦",
+    "git 基础",
+    "设计模式",
+    "图片",
+    "unity hub",
+    "C 沙噗",
+    "隔膜",
+    "日历"
+  ]
+}

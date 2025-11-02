@@ -1,0 +1,292 @@
+{
+  "main": {
+    "id": "478f0f967ed37a1a",
+    "type": "split",
+    "children": [
+      {
+        "id": "2e15dd8391e71c3c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b38602748162310",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "编程习惯/赛博鬼火 vs 优秀工程.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "赛博鬼火 vs 优秀工程"
+            }
+          },
+          {
+            "id": "1b426f769adf8b16",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "名词解释/划分（partition）.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "划分（partition）"
+            }
+          },
+          {
+            "id": "3b682ec24e2294ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "编程习惯/有用的测试.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "有用的测试"
+            }
+          },
+          {
+            "id": "13273dd61ed3c88d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "编程习惯/选取合适的数据集.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "选取合适的数据集"
+            }
+          },
+          {
+            "id": "ffe61432d89a21e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "编程习惯/赛博鬼火 vs 优秀工程.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "赛博鬼火 vs 优秀工程"
+            }
+          },
+          {
+            "id": "b71ec3ef944ce256",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "编程习惯/避免魔术数字.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "避免魔术数字"
+            }
+          },
+          {
+            "id": "357a2bc970349e76",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "名词解释/声明.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "声明"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d555bb559ab837e2",
+    "type": "split",
+    "children": [
+      {
+        "id": "62087e83dd1c1829",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b68f420f3ebdadc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "8ce9048783681d94",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "8d9ecbd987c16bbf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "77da94b1452c13b9",
+    "type": "split",
+    "children": [
+      {
+        "id": "2026445ef4457618",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8d25bb57ce03d69d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "课程目的.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "课程目的 的反向链接列表"
+            }
+          },
+          {
+            "id": "5037e1a46fd5072b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "课程目的.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "课程目的 的出链列表"
+            }
+          },
+          {
+            "id": "bf84d1b62584029f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "100e71557e0e4a71",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "课程目的.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "课程目的 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false,
+      "random-note:开始漫游笔记": false
+    }
+  },
+  "active": "357a2bc970349e76",
+  "lastOpenFiles": [
+    "编程习惯/没用的测试.md",
+    "名词解释/客户.md",
+    "编程习惯/代码审查.md",
+    "参考文献/为什么我们不该使用全局变量.md",
+    "参考文献.md",
+    "参考文献",
+    "编程习惯/避免重复自己.md",
+    "编程习惯/课程目的.md",
+    "编程习惯/使用好的名字.md",
+    "编程习惯/避免魔术数字.md",
+    "编程习惯/赛博鬼火 vs 优秀工程.md",
+    "编程习惯/有用的测试.md",
+    "编程习惯/选取合适的数据集.md",
+    "编程习惯/选取大小适中的数据集.md",
+    "typescript 语言/精度丢失.md",
+    "名词解释/划分（partition）.md",
+    "名词解释/子域.md",
+    "编程习惯/检查代码.md",
+    "编程习惯/函数相关.md",
+    "typescript 语言/TypeScript 编译操作.md",
+    "typescript 语言/API 使用教程.md",
+    "typescript 语言/对象类型（Object literals and object types ）.md",
+    "typescript 语言/遍历.md",
+    "typescript 语言/变量推断.md",
+    "名词解释/模块.md",
+    "名词解释/静态数据，动态数据，常量.md",
+    "未命名.base",
+    "typescript 语言/精度丢失的原因.png",
+    "typescript 语言",
+    "编程习惯",
+    "名词解释"
+  ]
+}

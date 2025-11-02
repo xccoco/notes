@@ -1,0 +1,1 @@
+独属于 Unity 的一个类。在创建一个 public 的 GameEvent 后，你可以在 Inspector 中自由选择具有相同传入参数类型的任何方法。这个 GameEvent 可被视为这些方法的集合，调用 GameEvent 时即可调用存储于其中的所有方法。

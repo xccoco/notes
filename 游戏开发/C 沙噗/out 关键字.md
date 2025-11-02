@@ -1,0 +1,1 @@
+用途是和 `Enum` 中的 `TryGetValue` 搭配，例如：`eventDictionary.TryGetValue(eventName, out Action thisEvent)` 意思是，在 `eventDictionart` 这个 `Enum` 里面试图寻找 `eventName`，
